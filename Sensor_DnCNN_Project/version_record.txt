@@ -1,0 +1,2 @@
+train_1d_demo.py
+ver 1.0 仅使用dncnn，改变卷积核的长度，此版本加入对高频段的loss的参数
